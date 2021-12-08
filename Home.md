@@ -4,4 +4,4 @@ The Champion Management Platform is a custom Teams app that enables organization
 
 The app provides an easy interface for designated users to add members to the champion program, preview, collaborate and communicate and build a community of Champions.
 
-![CMP Screen](./Images/AddTab_Teams.png)
+![CMP Screen](https://github.com/OfficeDev/microsoft-teams-apps-champion-management/blob/main/Images/AddTab_Teams.png)
