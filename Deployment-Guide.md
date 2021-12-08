@@ -29,7 +29,7 @@ If desired the administrator can configure the installation location including t
 1.	Update the ***"src/webparts/XXXXX/config/siteconfig.json"*** configuration file. Changing the values in the JSON file will customize the SharePoint list location and/or schema when it is created during deployment.
  <br/>
 
-![Quick Start Guide](./Images/Siteconfig1.png)     
+![Quick Start Guide](../Images/Siteconfig1.png)     
 
 ```
 · inclusionPath (SharePoint inclusion path - e.g. sites or teams)
