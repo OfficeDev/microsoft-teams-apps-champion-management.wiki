@@ -145,9 +145,6 @@ Alternately you can also add the Champion Management Platform as a personal app 
  
 This first run experience needs to be completed by the person who will be an admin of the platform, as it is this experience that creates the initial resources (SPO site + assets (3 lists mentioned above). This user that completes the first run is added as a manager of the platform. Alternately you may need a SharePoint admin to run the first run so the site is created and then have them add you as a manager of the platform once the assets have been created. 
 
-
-  <br/>
-
 ![Quick Start Guide](https://github.com/OfficeDev/microsoft-teams-apps-champion-management/blob/main/Images/AddTab_ChampionAdd.png) 
 
 2. Click 'Add' to create the ***'Champion Management Platform'*** tab to your Teams (Alternately you can also just load the app as a personal app in the left rail here too).
@@ -166,11 +163,11 @@ This first run experience needs to be completed by the person who will be an adm
 
 6. If you still see the spinner message and do not see the success message even after 2 minutes or if you see any error alerts, try clicking on refresh icon on top right. If you see the landing page with all the icons shown in the above picture the app set up is complete.
 
-![App Set Up](https://github.com/OfficeDev/microsoft-teams-apps-champion-management/blob/main/Images/Apprefresh.png)
+![App Set Up](https://github.com/OfficeDev/microsoft-teams-apps-champion-management/blob/main/Images/AppRefresh.png)
 
-If you still do not see the landing page after refresh please create an issue in the Github.
+If you still do not see the landing page after refresh, please create an issue in the GitHub.
 
-7. The landing page for an Admin will have access to the *Champion Leaderboard, Digital Badge, Enable Tournament of Teams* and the SharePoint lists (*Champions, Events,Event track Details, Digital Badges*), as well as Manage Approvals.
+7. The landing page for an Admin will have access to the *Champion Leaderboard, Digital Badge, Enable Tournament of Teams* and the SharePoint lists (*Champions, Events, Event track Details, Digital Badges*), as well as Manage Approvals.
 
 ![Quick Start Guide](https://github.com/OfficeDev/microsoft-teams-apps-champion-management/blob/main/Images/AddTab_Teams.png) 
 
