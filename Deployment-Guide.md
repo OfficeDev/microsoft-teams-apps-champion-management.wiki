@@ -151,20 +151,29 @@ This first run experience needs to be completed by the person who will be an adm
 ![Quick Start Guide](https://github.com/OfficeDev/microsoft-teams-apps-champion-management/blob/main/Images/AddTab_ChampionAdd.png) 
 
 2. Click 'Add' to create the ***'Champion Management Platform'*** tab to your Teams (Alternately you can also just load the app as a personal app in the left rail here too).
-3. After clicking on 'Add', the app set up will start and you will see a spinner as shown below. The set up may take around 1-2 minutes.<br/>
+
+3. After clicking on 'Add', the app set up will start and you will see a spinner as shown below. The set up may take around 1-2 minutes.
+
 ![App Set Up](https://github.com/OfficeDev/microsoft-teams-apps-champion-management/blob/main/Images/AppLoading.png)
+
 4. After the set up is complete a success message is shown as below. The below snapshot is from Teams in browser. The same message would look different in Teams client.
-<br/>
-![App Set Up](https://github.com/OfficeDev/microsoft-teams-apps-champion-management/blob/main/Images/SuccessMessage.png) 
-5. On clicking 'OK' the landing page is displayed. <br />
+
+![App Set Up](https://github.com/OfficeDev/microsoft-teams-apps-champion-management/blob/main/Images/SuccessMessage.png)
+ 
+5. On clicking 'OK' the landing page is displayed. 
+
 ![App Set Up](https://github.com/OfficeDev/microsoft-teams-apps-champion-management/blob/main/Images/AddTab_Teams.png)
-6. If you still see the spinner message and do not see the success message even after 2 minutes or if you see any error alerts, try clicking on refresh icon on top right. If you see the landing page with all the icons shown in the above picture the app set up is complete.<br />
+
+6. If you still see the spinner message and do not see the success message even after 2 minutes or if you see any error alerts, try clicking on refresh icon on top right. If you see the landing page with all the icons shown in the above picture the app set up is complete.
+
 ![App Set Up](https://github.com/OfficeDev/microsoft-teams-apps-champion-management/blob/main/Images/Apprefresh.png)
+
 If you still do not see the landing page after refresh please create an issue in the Github.
+
 7. The landing page for an Admin will have access to the *Champion Leaderboard, Digital Badge, Enable Tournament of Teams* and the SharePoint lists (*Champions, Events,Event track Details, Digital Badges*), as well as Manage Approvals.
-  <br/>
 
 ![Quick Start Guide](https://github.com/OfficeDev/microsoft-teams-apps-champion-management/blob/main/Images/AddTab_Teams.png) 
+
 8. Grant Permissions to users:
 
 · Navigate to the URL for the Champion Management Platform site as the administrator. 
@@ -177,8 +186,6 @@ If you still do not see the landing page after refresh please create an issue in
 
 - Select Grant permissions 
  
-<br/>
-
 ![Quick Start Guide](https://github.com/OfficeDev/microsoft-teams-apps-champion-management/blob/main/Images/AddEveryone.png) 
 
 - Select Share <br/>
