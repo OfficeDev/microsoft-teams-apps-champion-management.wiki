@@ -17,8 +17,8 @@
  Yes, CMP v2.3 supports the translations for below 12 languages, 
 
 - Arabic (SA)
-- Chinese
-- Chinese (TW)
+- Chinese (Simplified)
+- Chinese (Traditional)
 - English (US)
 - French
 - German
