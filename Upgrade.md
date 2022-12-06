@@ -45,7 +45,7 @@ If you already had "Tournament of Teams" enabled before the upgrade, click on "E
 
 1. Navigate to App Catalog. Do not delete the existing package. Upload the new package that is downloaded from "sharepoint/solution" folder which will replace the existing package.
 
-    ![Upgrade](https://github.com/OfficeDev/microsoft-teams-apps-champion-management/blob/main/Images/Upgrade_Modern_AppCatalog1.png) 
+    ![Upgrade](https://github.com/OfficeDev/microsoft-teams-apps-champion-management/blob/main/Images/Upgrade_Modern_AppCatalog1.PNG) 
 
 1. After uploading the package, select "Enable this app and add it to all sites" and click on "Enable App"
 
@@ -57,7 +57,7 @@ If you already had "Tournament of Teams" enabled before the upgrade, click on "E
 
 1. Once done, click on "Add to Teams" to make this app available in Teams
 
-    ![Upgrade](https://github.com/OfficeDev/microsoft-teams-apps-champion-management/blob/main/Images/Modern_AppCatalog4.png)
+    ![Upgrade](https://github.com/OfficeDev/microsoft-teams-apps-champion-management/blob/main/Images/Modern_AppCatalog4.PNG)
 
 ``` Continue with steps 5 to 8 from the previous section.```
 
