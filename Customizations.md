@@ -90,7 +90,7 @@ For eg: If any of these column is no longer needed for the app, it can configure
     - Group
     - Focus Area
 
- ![Customization](https://github.com/OfficeDev/microsoft-teams-apps-champion-management/blob/main/Images/Customization7.png)   
+ ![Customization](https://github.com/OfficeDev/microsoft-teams-apps-champion-management/blob/main/Images/customization7.png)   
 
 >**Important Note:**
 1. Do not delete or change the type of any column in the "Member List".
