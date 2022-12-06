@@ -72,7 +72,7 @@ Continuing below steps you can take the cmp.sppkg file from the ***cmp.sppkg*** 
 
 1. Click on "Upload" under "Manage Apps" and upload the package file.
 
-    ![Quick Start Guide](https://github.com/OfficeDev/microsoft-teams-apps-champion-management/blob/main/Images/Modern_AppCatalog1.png)
+    ![Quick Start Guide](https://github.com/OfficeDev/microsoft-teams-apps-champion-management/blob/main/Images/Modern_AppCatalog1.PNG)
 
 1. After uploading the package, select "Enable this app and add it to all sites" and click on "Enable App"
 
