@@ -84,7 +84,7 @@ Continuing below steps you can take the cmp.sppkg file from the ***cmp.sppkg*** 
 
 1. Once done, click on "Add to Teams" to make this app available in Teams
 
-    ![Quick Start Guide](https://github.com/OfficeDev/microsoft-teams-apps-champion-management/blob/main/Images/Modern_AppCatalog4.png)
+    ![Quick Start Guide](https://github.com/OfficeDev/microsoft-teams-apps-champion-management/blob/main/Images/Modern_AppCatalog4.PNG)
 
 ## Customized Installation
 
@@ -181,7 +181,7 @@ If desired the administrator can configure the installation location including t
 
 6. If you still see the spinner message and do not see the success message even after 2 minutes or if you see any error alerts, try clicking on refresh icon on top right. If you see the landing page with all the icons shown in the above picture the app set up is complete.
 
-    ![App Set Up](https://github.com/OfficeDev/microsoft-teams-apps-champion-management/blob/main/Images/Apprefresh.png)
+    ![App Set Up](https://github.com/OfficeDev/microsoft-teams-apps-champion-management/blob/main/Images/AppRefresh.png)
 
     If you still do not see the landing page after refresh please create an issue in the GitHub.
 
