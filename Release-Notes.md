@@ -15,6 +15,19 @@ This page contains the different release details for Champion Management Platfor
 
 ## Release notes
 
+### 2.5 (Dec 21, 2023)
+
+Below improvements released,
+
+- New Feature: Ability for Admins to modify App Title from "Manage Config Settings" page under "Admin Settings". The app title is applied to the app header and navigation.
+- New Feature: Champions Report for Admins
+- New Feature: Leaderboard UI improvements
+- New Feature: Champions' names in the app are replaced with Person cards.
+- New Feature: Accessibility compliant UI
+- Bug Fix: When a tournament name has a apostrophe an error shows up "My Dashboard" of "Tournament of Teams module"
+- Removed dependency on 'Sites.Manage.All' API permission. This permission is no longer required to set up the app.
+- Upgraded SPFX version from 1.15 to 1.17.
+
 ### 2.4 (Dec 6, 2022)
 
 Below improvements released,
@@ -92,7 +105,7 @@ Below improvements released,
 - 'Member List' is now created right under 'ChampionManagementPlatform' site. This was created in the root site in version 1.1
 - 'Manage Approvals' functionality is added to the App. The Admins can now see this additional feature in the home page. This screen can be used by the admins to Approve/Reject the champion nominations easily.
 
-![Quick Start Guide](https://github.com/OfficeDev/microsoft-teams-apps-champion-management/blob/main/Images/ManageApprovalsIcon.png) 
+![Quick Start Guide](../Images/ManageApprovalsIcon.png) 
 
 - Column type for 'Description' is modified to 'Single line of text' from 'Choice'
 - 'Member Name' and 'Event Name' columns are added to 'Event Track List' SharePoint list.
