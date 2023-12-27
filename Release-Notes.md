@@ -3,6 +3,7 @@ This page contains the different release details for Champion Management Platfor
 ## Version history
 | Version | Release Date |
 |----|----|
+| 2.5 | Dec 21, 2023 |
 | 2.4 | Dec 6, 2022 |
 | 2.3 | Jul 28, 2022 |
 | 2.2 | May 17, 2022 |
