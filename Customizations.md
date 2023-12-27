@@ -75,19 +75,19 @@ Below are the high level steps to get you started on customizing the template.
      <br /> 
 NOTE: Make sure the App Title doesn't exceed 30 characters.
 
-    ![Customization](../Images/CustomizeAppTitle1.png)  
+    ![Customization](https://github.com/OfficeDev/microsoft-teams-apps-champion-management/blob/main/Images/CustomizeAppTitle1.png)  
     
    - To change the App title as it appears on the tab, modify the below property in the manifest file
      * staticTabs
 <br/><br/>
     
-    ![Customization](../Images/CustomizeAppTitle2.png)  
+    ![Customization](https://github.com/OfficeDev/microsoft-teams-apps-champion-management/blob/main/Images/CustomizeAppTitle2.png)  
 
 1. Delete the `TeamsSPFxApp.zip` folder and create a new zip folder with the 2 images and the manifest file in the same location with exactly the same name `TeamsSPFxApp.zip`.
 
 1. Navigate to `Teams Admin Center` and upload the `TeamsSPFxApp.zip` zip file. The title changes to the app will take effect in Teams as shown below.
 
-![Customization](../Images/CustomizeAppTitle3.png)  
+![Customization](https://github.com/OfficeDev/microsoft-teams-apps-champion-management/blob/main/Images/CustomizeAppTitle3.png)  
 
 
 ## Customize Member List

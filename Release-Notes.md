@@ -105,7 +105,7 @@ Below improvements released,
 - 'Member List' is now created right under 'ChampionManagementPlatform' site. This was created in the root site in version 1.1
 - 'Manage Approvals' functionality is added to the App. The Admins can now see this additional feature in the home page. This screen can be used by the admins to Approve/Reject the champion nominations easily.
 
-![Quick Start Guide](../Images/ManageApprovalsIcon.png) 
+![Quick Start Guide](https://github.com/OfficeDev/microsoft-teams-apps-champion-management/blob/main/Images/ManageApprovalsIcon.png) 
 
 - Column type for 'Description' is modified to 'Single line of text' from 'Choice'
 - 'Member Name' and 'Event Name' columns are added to 'Event Track List' SharePoint list.
