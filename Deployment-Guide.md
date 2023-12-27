@@ -80,7 +80,7 @@ Continuing below steps you can take the cmp.sppkg file from the ***cmp.sppkg*** 
 
 1. Click on "Upload" under "Manage Apps" and upload the package file.
 
-    ![Quick Start Guide](https://github.com/OfficeDev/microsoft-teams-apps-champion-management/blob/main/Images/Modern_AppCatalog1.png)
+    ![Quick Start Guide](https://github.com/OfficeDev/microsoft-teams-apps-champion-management/blob/main/Images/Modern_AppCatalog1.PNG)
 
 1. After uploading the package, select "Enable this app and add it to all sites" and click on "Enable App"
 
@@ -92,7 +92,7 @@ Continuing below steps you can take the cmp.sppkg file from the ***cmp.sppkg*** 
 
 1. Once done, click on "Add to Teams" to make this app available in Teams. Sometimes you may see an error after clicking "Add to Teams". Navigate to "Manage Apps" in Teams Admins center to verify if the ChampionManagementPlatform is created. If yes, you can ignore the error and proceed.
 
-    ![Quick Start Guide](https://github.com/OfficeDev/microsoft-teams-apps-champion-management/blob/main/Images/Modern_AppCatalog4.png)
+    ![Quick Start Guide](https://github.com/OfficeDev/microsoft-teams-apps-champion-management/blob/main/Images/Modern_AppCatalog4.PNG)
 
 1. Repeat steps 1-2 to deploy another package file "mgt-spfx-vv3.sppkg" to the App catalog by selecting "Enable this app and it to all sites" option. This package can be picked from ***"sharepoint/solution"*** location of the GitHub repo here. This package is required for the person card feature when hover over a champion name in the app.
 
@@ -195,7 +195,7 @@ If desired the administrator can configure the installation location including t
 
 6. If you still see the spinner message and do not see the success message even after 2 minutes or if you see any error alerts, try clicking on refresh icon on top right. If you see the landing page with all the icons shown in the above picture the app set up is complete.
 
-    ![App Set Up](https://github.com/OfficeDev/microsoft-teams-apps-champion-management/blob/main/Images/Apprefresh.png)
+    ![App Set Up](https://github.com/OfficeDev/microsoft-teams-apps-champion-management/blob/main/Images/AppRefresh.png)
 
     If you still do not see the landing page after refresh please create an issue in the GitHub.
 
