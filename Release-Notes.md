@@ -23,7 +23,7 @@ Below improvements released,
 - New Feature: Ability for Admins to add/modify other Admins to the app from "Add Member" module.
 - Upgraded Teams JS to version 2.21.0
 - Updated "Record Event" feature. Events recorded with count greater than '1' will be entered as separate records in the sharepoint list. This is to fix the discrepancy in the report.
-- Fixed accessbility issues
+- Fixed accessibility issues
 
 
 ### 2.5 (Dec 21, 2023)
